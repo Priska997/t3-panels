@@ -1,0 +1,12 @@
+{
+  "$schema": "https://t3.codes/schema/t3.json",
+  "scripts": [
+    {
+      "name": "Panels",
+      "command": "npx t3-panels --port 4310",
+      "icon": "play",
+      "previewUrl": "http://127.0.0.1:4310",
+      "autoOpenPreview": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "t3-panels",
+  "version": "0.1.0",
+  "description": "Side panels for T3 Code: a thread board and provider usage meters, served locally and opened in T3's Browser panel.",
+  "type": "module",
+  "bin": {
+    "t3-panels": "bin/t3-panels.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "public"
+  ],
+  "scripts": {
+    "start": "node bin/t3-panels.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "TODO"
+}
