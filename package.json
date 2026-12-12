@@ -18,5 +18,20 @@
   "engines": {
     "node": ">=20"
   },
-  "license": "TODO"
+  "license": "MIT",
+  "author": "Yaqi Yu (https://github.com/Priska997)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Priska997/t3-panels.git"
+  },
+  "homepage": "https://github.com/Priska997/t3-panels#readme",
+  "bugs": "https://github.com/Priska997/t3-panels/issues",
+  "keywords": [
+    "t3-code",
+    "coding-agents",
+    "claude-code",
+    "codex",
+    "dashboard",
+    "developer-tools"
+  ]
 }

@@ -2,8 +2,9 @@
 
 Side panels for [T3 Code](https://t3.codes): a thread board grouped by title prefix, and usage meters for Claude, Codex and Antigravity. It runs as a small local web server that T3 opens in its right-hand Browser panel.
 
-![Screenshot placeholder](docs/screenshot.png)
-<!-- TODO: add docs/screenshot.png -->
+<img src="docs/screenshot.png" alt="t3-panels with usage meters above threads grouped by ticket" width="480">
+
+<sub>Screenshot uses made-up threads and usage numbers.</sub>
 
 ## Why
 
@@ -29,7 +30,7 @@ t3-panels has no runtime dependencies.
 ## Install and run
 
 ```sh
-npx t3-panels                 # once published to npm
+npx github:Priska997/t3-panels
 # or from a clone
 node bin/t3-panels.js
 ```
@@ -52,7 +53,7 @@ Add a script to the project's `t3.json` (see [`t3.json`](./t3.json) in this repo
   "scripts": [
     {
       "name": "Panels",
-      "command": "npx t3-panels --port 4310",
+      "command": "npx github:Priska997/t3-panels --port 4310",
       "icon": "play",
       "previewUrl": "http://127.0.0.1:4310",
       "autoOpenPreview": true
@@ -61,7 +62,7 @@ Add a script to the project's `t3.json` (see [`t3.json`](./t3.json) in this repo
 }
 ```
 
-Run the "Panels" script from the T3 scripts menu. T3 starts the server in a terminal at the project root, so threads of that project are listed, and opens the page in the Browser panel. Before the package is on npm, point `command` at your clone, for example `node /path/to/t3-panels/bin/t3-panels.js --port 4310`.
+Run the "Panels" script from the T3 scripts menu. T3 starts the server in a terminal at the project root, so threads of that project are listed, and opens the page in the Browser panel. To run from a clone instead, set `command` to `node /path/to/t3-panels/bin/t3-panels.js --port 4310`.
 
 ## Add a panel
 
@@ -83,4 +84,4 @@ Run tests with `npm test`.
 
 ## License
 
-TODO
+[MIT](LICENSE)

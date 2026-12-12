@@ -3,7 +3,7 @@
   "scripts": [
     {
       "name": "Panels",
-      "command": "npx t3-panels --port 4310",
+      "command": "node bin/t3-panels.js --port 4310",
       "icon": "play",
       "previewUrl": "http://127.0.0.1:4310",
       "autoOpenPreview": true
